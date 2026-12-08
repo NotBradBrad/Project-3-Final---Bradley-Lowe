@@ -2,17 +2,21 @@
     box-sizing: border-box;
 }
 
+html {
+    min-height: 100%;
+}
+
 body {
     margin: 0;
+    min-height: 100vh;
     background: linear-gradient(180deg, #080c20, #10102b);
     color: white;
     font-family: Arial, sans-serif;
     text-align: center;
-    min-height: 100vh;
 }
 
 header {
-    padding: 25px 20px;
+    padding: 30px 20px 25px;
 }
 
 h1 {
@@ -31,28 +35,36 @@ header p {
 }
 
 main {
-    max-width: 1000px;
+    width: calc(100% - 40px);
+    max-width: 960px;
     margin: 0 auto;
-    padding: 0 20px 40px;
+    padding-bottom: 40px;
 }
 
 #game-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
     margin: 0 auto 35px;
-    max-width: 960px;
 }
 
 canvas {
     display: block;
-    margin: auto;
+    margin: 0 auto;
+    width: 960px !important;
     max-width: 100%;
     height: auto !important;
-    border: 2px solid #514b80;
+    aspect-ratio: 4 / 3;
+    box-sizing: content-box;
     border-radius: 8px;
+    outline: 2px solid #514b80;
     box-shadow: 0 0 25px rgba(100, 80, 180, 0.25);
 }
 
 .artist-statement,
 .references {
+    width: 100%;
     background-color: #151932;
     border: 1px solid #39365e;
     border-radius: 10px;
@@ -86,12 +98,41 @@ h2 {
     color: #d9dbea;
 }
 
+.references li:last-child {
+    margin-bottom: 0;
+}
+
 .references a {
     color: #b19cd9;
     text-decoration: none;
+    overflow-wrap: anywhere;
 }
 
 .references a:hover {
     color: #ffffff;
     text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 34px;
+        letter-spacing: 2px;
+    }
+
+    main {
+        width: calc(100% - 24px);
+    }
+
+    .artist-statement,
+    .references {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
 }
