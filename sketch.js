@@ -1331,7 +1331,7 @@ function drawPlanet(x, y, size) {
   stroke(215, 205, 255, 140);
   strokeWeight(2);
 
-  arc(0, 0, size * 1.76, size * 0.48, 0, PI);
+  arc(0, 0, size * 1.65, size * 0.43, 0, PI);
 
   pop();
   pop();
