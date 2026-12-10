@@ -1,138 +1,20 @@
-* {
-    box-sizing: border-box;
-}
-
-html {
-    min-height: 100%;
-}
-
-body {
-    margin: 0;
-    min-height: 100vh;
-    background: linear-gradient(180deg, #080c20, #10102b);
-    color: white;
-    font-family: Arial, sans-serif;
-    text-align: center;
-}
-
-header {
-    padding: 30px 20px 25px;
-}
-
-h1 {
-    margin: 0;
-    font-family: "Courier New", monospace;
-    font-size: 48px;
-    letter-spacing: 4px;
-    color: #b19cd9;
-    text-shadow: 0 0 15px rgba(177, 156, 217, 0.4);
-}
-
-header p {
-    margin: 10px 0 0;
-    font-size: 16px;
-    color: #c5c8e0;
-}
-
-main {
-    width: calc(100% - 40px);
-    max-width: 960px;
-    margin: 0 auto;
-    padding-bottom: 40px;
-}
-
-#game-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    margin: 0 auto 35px;
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  color: white;
+  font-family: "Times New Roman", serif;
+  text-align: center;
 }
 
 canvas {
-    display: block;
-    margin: 0 auto;
-    width: 960px !important;
-    max-width: 100%;
-    height: auto !important;
-    aspect-ratio: 4 / 3;
-    box-sizing: content-box;
-    border-radius: 8px;
-    outline: 2px solid #514b80;
-    box-shadow: 0 0 25px rgba(100, 80, 180, 0.25);
+  display: block;
+  margin: 30px auto;
 }
 
-.artist-statement,
-.references {
-    width: 100%;
-    background-color: #151932;
-    border: 1px solid #39365e;
-    border-radius: 10px;
-    padding: 25px 30px;
-    margin: 25px auto;
-    text-align: left;
-}
-
-h2 {
-    font-family: "Courier New", monospace;
-    font-size: 25px;
-    color: #b19cd9;
-    margin: 0 0 18px;
-}
-
-.artist-statement p {
-    font-size: 16px;
-    line-height: 1.8;
-    color: #d9dbea;
-    margin: 0;
-}
-
-.references ul {
-    padding-left: 22px;
-    margin: 0;
-}
-
-.references li {
-    margin-bottom: 12px;
-    line-height: 1.6;
-    color: #d9dbea;
-}
-
-.references li:last-child {
-    margin-bottom: 0;
-}
-
-.references a {
-    color: #b19cd9;
-    text-decoration: none;
-    overflow-wrap: anywhere;
-}
-
-.references a:hover {
-    color: #ffffff;
-    text-decoration: underline;
-}
-
-@media (max-width: 600px) {
-    header {
-        padding: 25px 15px;
-    }
-
-    h1 {
-        font-size: 34px;
-        letter-spacing: 2px;
-    }
-
-    main {
-        width: calc(100% - 24px);
-    }
-
-    .artist-statement,
-    .references {
-        padding: 20px;
-    }
-
-    h2 {
-        font-size: 22px;
-    }
+nav a {
+  color: white;
+  text-decoration: underline;
+  font-size: 20px;
+  margin: 0 15px;
 }
