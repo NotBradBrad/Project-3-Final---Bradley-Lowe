@@ -1,120 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.1/dist/p5.sound.min.js"></script>
 
-    <title>Cosmic Rush</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="utf-8" />
+  </head>
 
-    <link rel="stylesheet" href="style.css">
-
-    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.min.js"></script>
-</head>
-
-<body>
-
-    <header>
-        <h1>Cosmic Rush</h1>
-        <p>Created by Bradley Lowe</p>
-    </header>
-
+  <body>
     <main>
+      <h1>Bradley Lowe</h1>
+      <p>Greetings and Welcome to My Portfolio!</p>
 
-        <div id="game-container"></div>
-
-        <section class="artist-statement">
-
-            <h2>Artist Statement</h2>
-
-            <p>
-                For my final project, I wanted to create a space-themed
-                game called Cosmic Rush. The idea behind the game is to
-                see how far you can travel through space without losing
-                all three lives. As you progress, the obstacles become
-                faster and harder to avoid. I also wanted to include
-                different difficulty levels and achievements so there
-                would be more to the game than just getting a high score.
-                For the visuals, I went with a cartoon-style astronaut
-                and used shades of blue and purple throughout the menus.
-            </p>
-
-        </section>
-
-        <section class="references">
-
-            <h2>References</h2>
-
-            <ul>
-                <li>
-                    <a href="https://opengameart.org/content/space-background-7" target="_blank" rel="noopener">
-                        Space Background
-                    </a>
-                    by drakzlin
-                </li>
-
-                <li>
-                    <a href="https://opengameart.org/content/exploration-theme" target="_blank" rel="noopener">
-                        Exploration Theme
-                    </a>
-                    by Cleyton Kauffman
-                </li>
-
-                <li>
-                    <a href="https://opengameart.org/content/vintage-menu" target="_blank" rel="noopener">
-                        Vintage Menu
-                    </a>
-                    by iamoneabe
-                </li>
-
-                <li>
-                    <a href="https://opengameart.org/content/game-over-theme" target="_blank" rel="noopener">
-                        Game Over Theme (No Hope)
-                    </a>
-                    by Cleyton Kauffman
-                </li>
-
-                <li>
-                    <a href="https://opengameart.org/content/metal-hit-0" target="_blank" rel="noopener">
-                        Metal Hit
-                    </a>
-                    by ycake
-                </li>
-
-                <li>
-                    <a href="https://opengameart.org/content/alertnotification-sound" target="_blank" rel="noopener">
-                        Alert/Notification Sound
-                    </a>
-                    by frosty ham
-                </li>
-
-                <li>
-                    <a href="https://opengameart.org/content/8bit-menu-highlight" target="_blank" rel="noopener">
-                        8bit Menu Highlight
-                    </a>
-                    by Fupi
-                </li>
-
-            </ul>
-
-        </section>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
 
     </main>
-
     <script src="sketch.js"></script>
-
-    <script>
-        const originalSetup = setup;
-
-        setup = async function () {
-            await originalSetup();
-
-            const canvas = document.querySelector("canvas");
-
-            if (canvas) {
-                document.getElementById("game-container").appendChild(canvas);
-            }
-        };
-    </script>
-
-</body>
+  </body>
 </html>
