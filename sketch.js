@@ -8,5 +8,8 @@ async function setup() {
 
 function draw() {
   background(0);
-  image(aquarium, 0, 0, width, height);
+
+  if (aquarium) {
+    image(aquarium, 0, 0, width, height);
+  }
 }
